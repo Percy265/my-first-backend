@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact Percy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="logo">Percy</div>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Contact</h1>
+    <form id="contactForm">
+      <label>
+        Name<br />
+        <input name="name" required />
+      </label>
+      <label>
+        Message<br />
+        <textarea name="message" required></textarea>
+      </label>
+      <button type="submit">Send</button>
+      <div id="contactResult" class="muted"></div>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
